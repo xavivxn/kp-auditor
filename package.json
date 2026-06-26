@@ -1,6 +1,7 @@
 {
-  "name": "my-agent",
-  "version": "0.0.0",
+  "name": "kp-auditor",
+  "version": "1.0.0",
+  "description": "KP Auditor — agente Eve de auditoría ofensiva de código para PRs y deploys a main",
   "type": "module",
   "imports": {
     "#*": "./agent/*",
@@ -20,6 +21,7 @@
   },
   "devDependencies": {
     "@types/node": "24.x",
+    "just-bash": "^3.0.2",
     "typescript": "7.0.1-rc"
   },
   "overrides": {
@@ -31,5 +33,4 @@
   "engines": {
     "node": "24.x"
   }
-
 }
