@@ -1,6 +1,8 @@
-# KP Auditor
+# KP Auditor MVP
 
-Agente de auditoría ofensiva de código construido con [Eve](https://eve.dev). Actúa como la mano derecha del Team Leader: revisa PRs, audita ramas nuevas y valida deploys hacia `main` en busca de vulnerabilidades.
+Agente de IA que audita e intenta hackear tu código en busca de vulnerabilidades y te avisa antes de que lleguen a producción.
+
+Construido con [Eve](https://eve.dev). Actúa como la mano derecha del Team Leader: revisa PRs, audita ramas nuevas y valida deploys hacia `main`.
 
 ## Modelo LLM (MVP)
 

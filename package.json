@@ -1,7 +1,7 @@
 {
   "name": "kp-auditor",
   "version": "1.0.0",
-  "description": "KP Auditor — agente Eve de auditoría ofensiva de código para PRs y deploys a main",
+  "description": "KP Auditor MVP - Agente de IA que audita e intenta hackear tu código en busca de vulnerabilidades y te avisa antes de que lleguen a producción.",
   "type": "module",
   "imports": {
     "#*": "./agent/*",
